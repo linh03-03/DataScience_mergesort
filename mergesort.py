@@ -46,18 +46,20 @@ def merge_sort(merge_list):
 # Hauptprogramm: Code wird nur ausgeführt wenn Datei direkt gestartet wird
 if __name__ == "__main__":
 
-    # Testdaten
     my_list = [54, 26, 93, 17, 77, 31, 44, 55, 20]
-    x = range(len(my_list)) # Zahlenreihe von 0 bis Länge der Liste
+    x = range(len(my_list))
 
-    # Plot vor der Sortierung
-    plt.plot(x, my_list)
+    plt.bar(x, my_list)
+    plt.title("Liste vor der Sortierung")
+    plt.xlabel("x")
+    plt.ylabel("y")
     plt.show()
 
-    # Merge-Algorithmus ausführen
     merge_sort(my_list)
-    x = range(len(my_list)) # diese Zeile könnte man entferen, weil Länge der Liste ändert sich nicht
+    x = range(len(my_list))
 
-    # Plot nach der Sortierung
-    plt.plot(x, my_list)
+    plt.bar(x, my_list)
+    plt.title("Liste nach der Sortierung")
+    plt.xlabel("x")
+    plt.ylabel("y")
     plt.show()
